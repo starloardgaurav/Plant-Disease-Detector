@@ -1,0 +1,272 @@
+{
+    "Healthy": {
+        "Cause": "No disease detected",
+        "Cure": ["No treatment required"]
+    },
+
+    "Apple___Apple_scab": {
+        "Cause": "Fungus - Venturia inaequalis",
+        "Cure": [
+            "Spray fungicides like Captan or Mancozeb",
+            "Remove fallen leaves",
+            "Use resistant varieties"
+        ]
+    },
+    "Apple___Black_rot": {
+        "Cause": "Fungus - Botryosphaeria obtusa",
+        "Cure": [
+            "Prune infected branches",
+            "Spray fungicide like Thiophanate-methyl",
+            "Remove mummified fruits"
+        ]
+    },
+    "Apple___Cedar_apple_rust": {
+        "Cause": "Fungus - Gymnosporangium juniperi-virginianae",
+        "Cure": [
+            "Remove nearby cedar trees",
+            "Apply fungicides (Myclobutanil, Propiconazole)",
+            "Use resistant apple varieties"
+        ]
+    },
+
+    "Blueberry___healthy": {
+        "Cause": "No disease detected",
+        "Cure": ["No treatment required"]
+    },
+
+    "Cherry___Powdery_mildew": {
+        "Cause": "Fungus - Podosphaera clandestina",
+        "Cure": [
+            "Spray sulfur-based fungicides",
+            "Prune overcrowded branches",
+            "Ensure proper sunlight"
+        ]
+    },
+    "Cherry___healthy": {
+        "Cause": "No disease detected",
+        "Cure": ["No treatment required"]
+    },
+
+    "Corn___Cercospora_leaf_spot Gray_leaf_spot": {
+        "Cause": "Fungus - Cercospora zeae-maydis",
+        "Cure": [
+            "Rotate crops",
+            "Spray fungicides like Strobilurins",
+            "Plant resistant hybrids"
+        ]
+    },
+    "Corn___Common_rust": {
+        "Cause": "Fungus - Puccinia sorghi",
+        "Cure": [
+            "Use resistant corn varieties",
+            "Apply fungicides if severe",
+            "Avoid late planting"
+        ]
+    },
+    "Corn___Northern_Leaf_Blight": {
+        "Cause": "Fungus - Exserohilum turcicum",
+        "Cure": [
+            "Use resistant hybrids",
+            "Apply fungicides like Mancozeb",
+            "Practice crop rotation"
+        ]
+    },
+    "Corn___healthy": {
+        "Cause": "No disease detected",
+        "Cure": ["No treatment required"]
+    },
+
+    "Grape___Black_rot": {
+        "Cause": "Fungus - Guignardia bidwellii",
+        "Cure": [
+            "Remove infected leaves and fruits",
+            "Spray fungicides (Mancozeb, Captan)",
+            "Improve air circulation in vineyard"
+        ]
+    },
+    "Grape___Esca_(Black_Measles)": {
+        "Cause": "Fungal complex (Phaeomoniella, Phaeoacremonium, Fomitiporia)",
+        "Cure": [
+            "Prune infected wood",
+            "Avoid vine stress",
+            "Apply sodium arsenite alternatives"
+        ]
+    },
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+        "Cause": "Fungus - Pseudocercospora vitis",
+        "Cure": [
+            "Spray protective fungicides",
+            "Destroy fallen leaves",
+            "Improve vineyard sanitation"
+        ]
+    },
+    "Grape___healthy": {
+        "Cause": "No disease detected",
+        "Cure": ["No treatment required"]
+    },
+
+    "Orange___Haunglongbing_(Citrus_greening)": {
+        "Cause": "Bacterium - Candidatus Liberibacter spp.",
+        "Cure": [
+            "Remove infected trees",
+            "Control psyllid insect vector",
+            "Use disease-free planting material"
+        ]
+    },
+
+    "Peach___Bacterial_spot": {
+        "Cause": "Bacterium - Xanthomonas campestris pv. pruni",
+        "Cure": [
+            "Apply copper sprays",
+            "Remove infected twigs",
+            "Use resistant varieties"
+        ]
+    },
+    "Peach___healthy": {
+        "Cause": "No disease detected",
+        "Cure": ["No treatment required"]
+    },
+
+    "Pepper,_bell___Bacterial_spot": {
+        "Cause": "Bacterium - Xanthomonas campestris",
+        "Cure": [
+            "Use copper-based fungicides",
+            "Avoid overhead irrigation",
+            "Use certified disease-free seeds"
+        ]
+    },
+    "Pepper,_bell___healthy": {
+        "Cause": "No disease detected",
+        "Cure": ["No treatment required"]
+    },
+
+    "Potato___Early_blight": {
+        "Cause": "Fungus - Alternaria solani",
+        "Cure": [
+            "Apply Mancozeb or Chlorothalonil sprays",
+            "Avoid waterlogging",
+            "Remove infected leaves"
+        ]
+    },
+    "Potato___Late_blight": {
+        "Cause": "Fungus - Phytophthora infestans",
+        "Cure": [
+            "Spray Metalaxyl or Copper oxychloride",
+            "Destroy infected plants",
+            "Ensure proper drainage"
+        ]
+    },
+    "Potato___healthy": {
+        "Cause": "No disease detected",
+        "Cure": ["No treatment required"]
+    },
+
+    "Raspberry___healthy": {
+        "Cause": "No disease detected",
+        "Cure": ["No treatment required"]
+    },
+
+    "Soybean___healthy": {
+        "Cause": "No disease detected",
+        "Cure": ["No treatment required"]
+    },
+
+    "Squash___Powdery_mildew": {
+        "Cause": "Fungus - Podosphaera xanthii",
+        "Cure": [
+            "Apply sulfur fungicides",
+            "Improve air circulation",
+            "Use resistant varieties"
+        ]
+    },
+
+    "Strawberry___Leaf_scorch": {
+        "Cause": "Fungus - Diplocarpon earlianum",
+        "Cure": [
+            "Remove infected leaves",
+            "Use fungicides (Captan, Thiram)",
+            "Ensure proper spacing"
+        ]
+    },
+    "Strawberry___healthy": {
+        "Cause": "No disease detected",
+        "Cure": ["No treatment required"]
+    },
+
+    "Tomato___Bacterial_spot": {
+        "Cause": "Bacterium - Xanthomonas campestris",
+        "Cure": [
+            "Apply copper fungicides",
+            "Use certified seeds",
+            "Avoid overhead irrigation"
+        ]
+    },
+    "Tomato___Early_blight": {
+        "Cause": "Fungus - Alternaria solani",
+        "Cure": [
+            "Spray Mancozeb or Chlorothalonil",
+            "Remove affected leaves",
+            "Ensure crop rotation"
+        ]
+    },
+    "Tomato___Late_blight": {
+        "Cause": "Fungus - Phytophthora infestans",
+        "Cure": [
+            "Apply Metalaxyl or Copper sprays",
+            "Ensure good drainage",
+            "Remove infected plants"
+        ]
+    },
+    "Tomato___Leaf_Mold": {
+        "Cause": "Fungus - Passalora fulva",
+        "Cure": [
+            "Apply fungicides like Chlorothalonil",
+            "Maintain low humidity",
+            "Use resistant varieties"
+        ]
+    },
+    "Tomato___Septoria_leaf_spot": {
+        "Cause": "Fungus - Septoria lycopersici",
+        "Cure": [
+            "Spray fungicides (Mancozeb, Chlorothalonil)",
+            "Remove infected leaves",
+            "Avoid wetting foliage"
+        ]
+    },
+    "Tomato___Spider_mites Two-spotted_spider_mite": {
+        "Cause": "Insect - Tetranychus urticae",
+        "Cure": [
+            "Spray miticides (Abamectin, Spiromesifen)",
+            "Wash leaves with water",
+            "Encourage natural predators"
+        ]
+    },
+    "Tomato___Target_Spot": {
+        "Cause": "Fungus - Corynespora cassiicola",
+        "Cure": [
+            "Spray fungicides (Mancozeb, Chlorothalonil)",
+            "Remove infected debris",
+            "Rotate crops"
+        ]
+    },
+    "Tomato___Tomato_mosaic_virus": {
+        "Cause": "Virus - Tomato mosaic virus (ToMV)",
+        "Cure": [
+            "No direct cure, remove infected plants",
+            "Use resistant varieties",
+            "Disinfect tools regularly"
+        ]
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+        "Cause": "Virus - TYLCV spread by whiteflies",
+        "Cure": [
+            "Control whiteflies with insecticides",
+            "Remove infected plants",
+            "Plant resistant tomato varieties"
+        ]
+    },
+    "Tomato___healthy": {
+        "Cause": "No disease detected",
+        "Cure": ["No treatment required"]
+    }
+}

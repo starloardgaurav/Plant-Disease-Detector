@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Plant Disease Result</title>
+</head>
+<body>
+    <h2>Prediction Result</h2>
+    <img src="{{ image }}" width="300"><br><br>
+
+    <h3>Disease Detected: {{ disease }}</h3>
+    <p><b>Cause:</b> {{ cause }}</p>
+    <p><b>Cure:</b></p>
+    <ul>
+        {% for step in cure %}
+            <li>{{ step }}</li>
+        {% endfor %}
+    </ul>
+
+    <a href="/">Try another image</a>
+</body>
+</html>
